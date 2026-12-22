@@ -26,8 +26,6 @@ The folder names differ from the titles shown in the games. This wiki uses the i
 - [Known limitations](#known-limitations)
 - [Project history](#project-history)
  
----
- 
 ## Getting started
  
 ### Download
@@ -56,9 +54,7 @@ There is nothing to install or build. Open either file in a modern desktop brows
 - `Advanced/Minecraft/index.html`
 - `Advanced/Tidewright/index.html`
  
-Terraforge needs WebGL, a keyboard and a mouse. Tidewright also has touch controls: drag to pan and pinch to zoom.
- 
----
+Terraforge needs WebGL, a keyboard, and a mouse. Tidewright also has touch controls: drag to pan and pinch to zoom.
  
 ## Repository layout
  
@@ -79,11 +75,9 @@ Games/
         └── index.html              Tidewright
 ```
  
----
- 
 ## Starfall Defender
  
-A wave-based space shooter in a 960 × 720 window. Enemies fly in, settle into formation and dive at you. Every fifth wave is a boss.
+A wave-based space shooter in a 960 × 720 window. Enemies fly in, settle into formation,n and dive at you. Every fifth wave is a boss.
  
 ### Modes
  
@@ -156,7 +150,7 @@ Every type except the drone and the UFO gains 1 HP every six waves. Enemies also
  
 ### Boss: Dreadnought
  
-A Dreadnought arrives on waves 5, 10, 15 and so on. The first has 260 HP, and each later one has 170 more. It changes phase at 66% and 33% health, and each change clears the bullets on screen.
+A Dreadnought arrives on waves 5, 10, 15, and so on. The first has 260 HP, and each later one has 170 more. It changes phase at 66% and 33% health, and each change clears the bullets on screen.
  
 | Attack | What happens |
 |---|---|
@@ -199,11 +193,9 @@ None of these images are in the repository. Built-in shapes and a star field are
 - Shoot enemies while they dive for double points.
 - Save bombs for boss spirals. They clear the screen and score points.
  
----
- 
 ## Neon Brawl Arena
  
-A top-down shooter with roguelike upgrades. Fight waves of enemies in a 2,600 × 1,800 arena, collect XP and choose an upgrade at each level. Walls and bushes are placed at random every run.
+A top-down shooter with roguelike upgrades. Fight waves of enemies in a 2,600 × 1,800 arena, collect XP, and choose an upgrade at each level. Walls and bushes are placed at random every run.
  
 ### Controls
  
@@ -235,7 +227,7 @@ The game pauses itself when its window loses focus.
  
 **Dash.** A short burst of speed that makes you briefly invulnerable, so you can go straight through bullets.
  
-**Super.** Charges as you deal damage, and needs 250 damage from empty. It fires 36 piercing bullets in a ring, deals triple damage to nearby enemies and clears nearby enemy bullets.
+**Super.** Charges as you deal damage, and needs 250 damage from empty. It fires 36 piercing bullets in a ring, deals triple damage to nearby enemies,s and clears nearby enemy bullets.
  
 **Bushes.** While you are in a bush, shooters more than 230 units away stop firing and dashers that far away stop charging. Enemies still walk toward you.
  
@@ -250,7 +242,7 @@ Enemies other than bosses have a 7% chance to drop one.
 | Icon | Power-up | Effect |
 |---|---|---|
 | `+` | Heal | Restores 35 HP |
-| `R` | Rapid fire | Faster shots that use no ammo, for 8 seconds |
+| `R` | Rapid fire | Faster shots that use no ammo for 8 seconds |
 | `S` | Shield | Blocks all hits for 6 seconds |
 | `>` | Speed | 45% faster for 8 seconds |
 | `B` | Bomb | Damages enemies in a wide area and clears enemy bullets |
@@ -288,7 +280,7 @@ Each level offers three random choices from this list.
 | Mini | From splitters and bosses | 10 | 8 | 5 | 1 | Small and fast |
 | The Overlord | Every 5th | 900 | 30 | 600 | 56 | Boss |
  
-These are base values. For regular enemies, each wave after the first adds 12% HP, 1.5% speed and 4% damage. Shooter bullets deal 80% of the listed damage. A circle and cross on the floor marks each spawn before it happens.
+These are base values. For regular enemies, each wave after the first adds 12% HP, 1.5% speed, and 4% damage. Shooter bullets deal 80% of the listed damage. A circle and cross on the floor mark each spawn before it happens.
  
 ### Boss: The Overlord
  
@@ -299,7 +291,7 @@ The Overlord appears on every fifth wave, and each new one gains another 60% of 
 - **Summon:** calls in grunts and minis
 - **Charge:** winds up, then rushes you
  
-Below half health it becomes enraged: it moves faster, rests less, fires denser patterns and summons more.
+Below half health, it becomes enraged: it moves faster, rests less, fires denser patterns,s and summons more.
  
 ### Tips
  
@@ -307,11 +299,9 @@ Below half health it becomes enraged: it moves faster, rests less, fires denser 
 - Lure the Overlord into a wall to cut its charge short.
 - Stay near your kills. XP is only pulled in from a short distance during a wave.
  
----
- 
 ## Terraforge
  
-A first-person 3D block sandbox. Explore a generated world, dig, build, light it up and set off explosives. Blocks are unlimited, and there is no crafting.
+A first-person 3D block sandbox. Explore a generated world, dig, build, light it up, and set off explosives. Blocks are unlimited, and there is no crafting.
  
 ### Controls
  
@@ -322,7 +312,7 @@ A first-person 3D block sandbox. Explore a generated world, dig, build, light it
 | Space | Jump, or swim up |
 | Space twice, or F | Turn flying on or off |
 | Shift | Sneak, or fly down |
-| Left click (hold) | Dig, attack or fire the mining laser |
+| Left click (hold) | Dig, attack, or fire the mining laser |
 | Right click | Place a block, or light a blast crate |
 | Shift + right click | Place a block against a blast crate without lighting it |
 | Middle click | Copy the block you are looking at |
@@ -398,7 +388,7 @@ Shards are a running score. You keep them when you die.
 - You have 20 health, shown as 10 cells.
 - After six seconds without damage, you recover 1 health every three seconds.
 - Falls of more than about 3.6 blocks hurt. Landing in water or flying is safe.
-- When you die you return to the spawn point with full health.
+- When you die, you return to the spawn point with full health.
  
 ### Settings
  
@@ -409,9 +399,7 @@ Shards are a running score. You keep them when you die.
 | Mouse speed | 1 to 20 | 8 |
 | Volume | Off to 100% | 70% |
  
-> **Only one world is saved at a time.** Choosing **New world**, or pressing **Play** with a different seed typed in, replaces your current world.
- 
----
+> **Only one world is saved at a time.  **** Choosing **New world**, or pressing **Play** with a different seed typed in, replaces your current world.
  
 ## Tidewright
  
@@ -438,7 +426,7 @@ Deliver the listed goods to the lighthouse store, then press **Build this floor*
 | 1 to 9, 0 | Pick a building from the bar |
 | Drag | Move the map, or draw belts |
 | Right click | Put the tool away, or remove a building |
-| Mouse wheel / pinch | Zoom |
+| Mouse wheel/pinch | Zoom |
 | WASD / Arrow keys | Move the map |
 | R | Rotate |
 | Q | Build another of what you point at |
@@ -459,7 +447,7 @@ A small iron line already runs when you arrive, and you start with 160 iron bars
 3. Put copper ore and coal on one belt and run it into a kiln.
 4. Use an arm to unload the kiln, and run a belt from the arm to the lighthouse.
 5. When both bars are full, press **Build this floor**.
-6. Place a windmill, a workbench and a power pole close to both, then set the workbench to gears.
+6. Place a windmill, a workbench, and a power pole close to both, then set the workbench to gears.
  
 ### Production chain
  
@@ -591,8 +579,6 @@ Each upgrade has 10 levels. The first level costs one medal, the second two, and
 | Choose what to make | Click the workbench and pick a recipe |
 | Choose what to take from the store | Click the arm and set a filter |
  
----
- 
 ## Save data
  
 | Game | Where | What is saved | When |
@@ -608,8 +594,6 @@ Each upgrade has 10 levels. The first level costs one medal, the second two, and
  
 In the Python games, a run you quit before it ends does not count toward the high score.
  
----
- 
 ## How the code works
  
 ### Python games
@@ -617,7 +601,7 @@ In the Python games, a run you quit before it ends does not count toward the hig
 Both games share the same design:
  
 - **Main loop.** `main()` runs at 60 frames per second, handles events, then calls `game.update()` and `game.draw()`. The time step is capped at 1/30 second.
-- **Game states.** A `Game` object holds everything and moves between states such as `menu`, `playing`, `paused`, `dying` and `gameover`. Neon Brawl adds `levelup`.
+- **Game states. **** A `Game` object holds everything and moves between states such as `menu`, `playing`, `paused`, `dying`, and `gameover`. Neon Brawl adds `levelup`.
 - **Data tables.** Enemies, weapons, pickups and upgrades are defined in dictionaries and lists near the classes that use them.
 - **Sound.** The `Sfx` class builds square, sawtooth, sine and noise waves at startup. The game still runs without an audio device.
 - **Effects.** `Particle`, `Ring` and `FloatText` objects, screen shake, brief freezes and slow motion are shared ideas in both files.
@@ -631,25 +615,23 @@ Both games share the same design:
  
 ### Terraforge
  
-- **Rendering.** Raw WebGL with custom shaders, and no 3D library.
+- **Rendering. **** Raw WebGL with custom shaders, and no 3D library.
 - **Textures.** Every 16 × 16 block texture is painted in code at startup.
-- **Terrain.** Gradient noise seeded from the world seed decides height, temperature and moisture. These choose the biome.
-- **Chunks.** The world is split into 16 × 16 × 96 chunks. Only visible block faces become geometry, with soft corner shading baked in.
-- **Lighting.** The shader handles up to 16 point lights at once, choosing the ones nearest to you.
+- **Terrain.** Gradient noise seeded from the world seed decides height, temperature, and moisture. These choose the biome.
+- **Chunks. **** The world is split into 16 × 16 × 96 chunks. Only visible block faces become geometry, with soft corner shading baked in.
+- **Lighting. **** The shader handles up to 16 point lights at once, choosing the ones nearest to you.
 - **Saving.** Only the blocks you changed are stored. The rest is generated again from the seed.
  
 The page exposes a `window.__tf` object for debugging in the browser console.
  
 ### Tidewright
  
-- **Simulation.** Runs in fixed steps of 1/30 second, separate from drawing. Faster speeds run more steps.
+- **Simulation. **** Runs in fixed steps of 1/30 second, separate from drawing. Faster speeds run more steps.
 - **Belts.** Each belt keeps two sorted lanes of items. Belts update from the end of the line backward so goods stay packed.
-- **Power.** Linked poles form networks. Each network compares supply with demand and slows its machines when it falls short.
+- **Power. **** Linked poles form networks. Each network compares supply with demand and slows its machines when it falls short.
 - **Rendering.** Canvas 2D, with artwork drawn in code and cached.
  
 In the source, the simulation sits between the `SIM-START` and `SIM-END` comments, apart from the interface code.
- 
----
  
 ## Extending the games
  
@@ -657,17 +639,17 @@ In the source, the simulation sits between the `SIM-START` and `SIM-END` comment
  
 1. Add an entry to `ETYPES` with its HP, colour, score, size and fire chance. Its sprite is created automatically.
 2. Add it to the row selection in `Game.start_wave()`.
-3. For a special attack, add a branch in `Enemy.shoot()`. Otherwise it fires straight down.
+3. For a special attack, add a branch in `Enemy.shoot()`. Otherwise, it fires straight down.
  
 ### Neon Brawl Arena: add an upgrade
  
 1. Write a function that changes the player, such as `def up_armor(p): p.max_hp += 50`.
-2. Add a row to `UPGRADES`: name, description, colour, function and an optional limit.
+2. Add a row to `UPGRADES`: name, description, colour, function, and an optional limit.
  
 ### Neon Brawl Arena: add an enemy
  
 1. Add an entry to `KINDS`.
-2. Add a movement branch in `Enemy.update()`. This step is required, because any unknown type falls through to the boss behaviour.
+2. Add a movement branch in `Enemy.update()`. This step is required because any unknown type falls through to the boss behaviour.
 3. Add it to the pool in `Game.start_wave()`.
  
 ### Terraforge: add a block
@@ -675,18 +657,16 @@ In the source, the simulation sits between the `SIM-START` and `SIM-END` comment
 1. Choose an unused ID from 31 to 99 and add it to the constants.
 2. Paint a texture with `tile('name', ...)`.
 3. Register the block with `blk(...)`, setting its type, textures, hardness, sound and optional light colour.
-4. Add it to `ITEMS` so it appears in the block list.
+4. Add it to `ITEMS`, so it appears in the block list.
  
 Avoid changing existing IDs, because saved worlds store them.
  
 ### Tidewright: add a recipe
  
 1. Add the item to the end of `ITEMS`. Saved belts store item positions in this list, so do not reorder it.
-2. Add the recipe to `REC` with its time, inputs, output count and unlock floor.
+2. Add the recipe to `REC` with its time, inputs, output count,t and unlock floor.
 3. Draw its icon in `ART`.
 4. Add a value in `VAL` if ships should ask for it.
- 
----
  
 ## Troubleshooting
  
@@ -699,21 +679,17 @@ Avoid changing existing IDs, because saved worlds store them.
 | Terraforge says it needs WebGL | Turn on hardware acceleration in the browser, or try another one |
 | Terraforge runs slowly | Lower the render distance |
 | A browser game forgot your progress | Use the same browser and file location, and avoid private windows |
-| A Tidewright workbench does nothing | Choose a recipe, connect power and check its inputs |
- 
----
+| A Tidewright workbench does nothing | Choose a recipe, connect power, and check its inputs |
  
 ## Known limitations
  
 - The Python high scores in the repository are the author's own, so a fresh download starts with them.
 - `__pycache__` folders are included in the repository, although Python recreates them.
-- There is no `requirements.txt`, licence file or automated test suite yet.
+- There is no `requirements.txt`, licence file, or automated test suite yet.
 - Starfall's image search list includes a folder path from the author's computer. It has no effect elsewhere.
 - Terraforge needs a keyboard and mouse, and keeps one world at a time.
 - Tidewright loads its fonts from Google Fonts. Offline, it falls back to system fonts.
 - Tidewright describes the windmill as about 45 kW, but the wind formula averages about 36 kW before upgrades.
- 
----
  
 ## Project history
  
